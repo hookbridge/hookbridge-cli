@@ -134,7 +134,7 @@ func TestEventTypesList_FeatureDisabled(t *testing.T) {
 	etServer(t, 404, "404 page not found\n")
 	_, _, err := runHB(t, "", "event-types", "list")
 	require.Error(t, err)
-	assert.Contains(t, err.Error(), "event types are not enabled for this project")
+	assert.Contains(t, err.Error(), "event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)")
 }
 
 // --- event-types get ---
@@ -661,7 +661,7 @@ func TestEndpointsRecover_FeatureDisabled(t *testing.T) {
 	etServer(t, 404, "404 page not found\n")
 	_, _, err := runHB(t, "", "endpoints", "recover", "ep_1", "--since", "2026-01-01T00:00:00Z")
 	require.Error(t, err)
-	assert.Contains(t, err.Error(), "event types are not enabled for this project")
+	assert.Contains(t, err.Error(), "event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)")
 }
 
 func TestEndpointsRecover_HelpMentionsOutbound(t *testing.T) {

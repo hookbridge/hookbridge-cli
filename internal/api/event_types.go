@@ -11,7 +11,7 @@ import (
 
 // ErrEventTypesDisabled is returned when an event-types route answers with a
 // plain-text 404, which is how the API reports that the feature is off.
-var ErrEventTypesDisabled = errors.New("event types are not enabled for this project")
+var ErrEventTypesDisabled = errors.New("event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)")
 
 // WithSendURL points webhook sends at a different host from the rest of the API.
 func (c *Client) WithSendURL(sendURL string) *Client {
