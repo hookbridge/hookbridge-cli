@@ -389,7 +389,7 @@ Error: inbound endpoint "01a002bd-d4ce-710b-b817-a757e78d0a16" not found — it 
 
 ### Event types
 
-These commands need the Event Types feature turned on for your project. If it is off, they fail with `event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)`. To turn it on, open the Hookbridge console, go to Projects, edit the project, and tick "Turn on event types". Names, ids and cursors are URL-escaped for you.
+These commands need the Event Types feature turned on for your project. If it is off, they fail with `event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)`. You can turn it off again only while the project has no event types. Names, ids and cursors are URL-escaped for you.
 
 ```bash
 hb event-types list [--group G] [--prefix P] [--include-archived] [--limit N] [--cursor C]
