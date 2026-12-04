@@ -163,7 +163,7 @@ func TestEventTypeRoutes_PlainText404_MeansFeatureDisabled(t *testing.T) {
 	_, err := NewClient(server.URL, "k").ListEventTypes(ListEventTypesParams{})
 	require.Error(t, err)
 	assert.True(t, errors.Is(err, ErrEventTypesDisabled))
-	assert.Contains(t, err.Error(), "event types are not enabled for this project")
+	assert.Contains(t, err.Error(), "event types are not enabled for this project; turn them on in the Hookbridge console (Projects → Edit Project → Turn on event types)")
 }
 
 func TestEventTypeRoutes_JSON404_IsNormalNotFound(t *testing.T) {
